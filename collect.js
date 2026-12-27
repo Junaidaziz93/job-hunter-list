@@ -6,7 +6,7 @@
 const fs = require('fs'), path = require('path');
 const OUT = process.argv[2] || 'jobs', LIB = process.argv[3] || path.join(__dirname, '..', 'assets');
 for (const f of ['places', 'engine', 'match']) (0, eval)(fs.readFileSync(path.join(LIB, f + '.js'), 'utf8'));
-const { Engine, Match } = globalThis, DAY = 864e5, HOME = 'PK', LANDS = Engine.LANDS;
+const { Engine, Match, Places } = globalThis, DAY = 864e5, HOME = 'PK', LANDS = Engine.LANDS;
 const boards = fs.readFileSync(path.join(__dirname, 'companies.txt'), 'utf8').split('\n').map(s => s.trim()).filter(s => s && s[0] !== '#');
 const pause = ms => new Promise(ok => setTimeout(ok, ms));
 
@@ -37,11 +37,14 @@ function row(j) {
   if (j.email) o.x = 1; if (j.check) o.h = j.check;
   return o;
 }
-/** Which lists a job belongs in: each of the seven countries it names, "remote" when people in the home country can take it, or else "other". */
+/** Which lists a job belongs in: each of the seven countries it names, "remote" when people in the home country can take it, and "other" for any further place. */
 function lists(j) {
-  const to = LANDS.filter(c => j.codes.includes(c));
+  const land = c => Places.byCode[c].region;
+  // "Europe" without a country counts for each European list too.
+  const to = LANDS.filter(c => j.codes.includes(c) || !j.codes.length && j.regions.includes(land(c)));
   if (!j.codes.includes(HOME) && (j.mode === 'remote' || j.worldwide) && Engine.reach(j, HOME) === 'yes') to.push('remote');
-  return to.length ? to : ['other'];
+  if (!to.length || j.regions.length || j.codes.some(c => !LANDS.includes(c))) to.push('other');
+  return to;
 }
 
 (async () => {
