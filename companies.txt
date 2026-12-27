@@ -1,0 +1,766 @@
+# Employers whose own hiring systems the list reads: system:slug|Name. The first part mirrors assets/boards.js.
+gh:gomotive|Motive
+gh:joblogic|Joblogic
+gh:careem
+gh:payoneer
+gh:discord
+gh:stripe
+gh:figma
+gh:gitlab
+gh:cloudflare
+gh:elastic
+gh:mongodb
+gh:datadog
+gh:airbnb
+gh:reddit
+gh:robinhood
+gh:lyft
+gh:coinbase
+gh:asana
+gh:twilio
+gh:dropbox
+gh:affirm
+gh:anthropic
+gh:databricks
+gh:pinterest
+gh:brex
+gh:instacart
+gh:squarespace
+gh:vercel
+gh:grafanalabs
+gh:sofi|SoFi
+gh:chime
+gh:toast
+gh:okta
+gh:samsara
+gh:gusto
+gh:hubspotjobs|HubSpot
+gh:hellofresh
+gh:n26
+gh:monzo
+gh:adyen
+gh:canonical
+gh:contentful
+gh:typeform
+gh:celonis
+gh:wikimedia
+gh:cockroachlabs
+gh:intercom|Intercom
+gh:mozilla
+gh:fivetran
+gh:axon
+gh:nuro
+gh:scopely
+gh:bitpanda
+gh:verkada
+gh:riotgames
+gh:epicgames
+gh:okx
+gh:smartsheet
+gh:cultureamp
+gh:zscaler
+gh:sumup
+gh:carta
+gh:rubrik|Rubrik
+gh:tide|Tide
+gh:faire
+gh:gemini
+gh:tripadvisor
+gh:flexport
+gh:block
+gh:duolingo
+gh:agoda
+gh:jfrog
+gh:similarweb
+gh:taboola
+gh:appsflyer
+gh:fireblocks
+gh:via
+gh:turing
+gh:tamara
+lever:binance|Binance
+lever:educative|Educative
+lever:nium|Nium
+lever:crypto|Crypto.com
+lever:extremenetworks|Extreme Networks
+lever:matchgroup|Match Group
+lever:metabase|Metabase
+lever:coupa|Coupa
+lever:contentsquare|Contentsquare
+lever:toptal|Toptal
+lever:spreetail|Spreetail
+lever:finn|FINN
+lever:veepee|Veepee
+lever:mindtickle|Mindtickle
+lever:greenlight|Greenlight
+lever:meesho|Meesho
+lever:swile|Swile
+ashby:temporal|Temporal
+ashby:supabase|Supabase
+ashby:linear|Linear
+ashby:posthog|PostHog
+ashby:zapier|Zapier
+ashby:replit|Replit
+ashby:elevenlabs|ElevenLabs
+ashby:vanta|Vanta
+ashby:sentry|Sentry
+ashby:docker|Docker
+ashby:kraken.com|Kraken
+ashby:deliveroo|Deliveroo
+ashby:trainline|Trainline
+ashby:lemonade|Lemonade
+ashby:synthesia|Synthesia
+ashby:clickup|ClickUp
+ashby:duck-duck-go|DuckDuckGo
+ashby:benchling|Benchling
+ashby:render|Render
+ashby:oyster|Oyster
+ashby:buffer|Buffer
+ashby:lovable|Lovable
+ashby:livekit|LiveKit
+gh:testlio|Testlio
+gh:mabl
+gh:saucelabs
+gh:smartbear
+gh:kaseya|Kaseya
+gh:scaleai
+gh:launchdarkly
+gh:circleci
+gh:mattermost
+gh:ghost
+gh:wizeline|Wizeline
+gh:consensys
+gh:bitgo
+gh:braze
+gh:chainguard
+gh:buildkite
+gh:honeycomb
+gh:pagerduty
+gh:newrelic
+gh:sourcegraph91
+gh:starburst
+gh:nextdoor
+gh:mixpanel
+gh:tigera
+gh:planetscale
+gh:labelbox
+gh:ripple
+lever:superside|Superside
+lever:jumpcloud|JumpCloud
+lever:sonatype|Sonatype
+lever:offchainlabs|Offchain Labs
+lever:tala|Tala
+ashby:clipboard|Clipboard Health
+ashby:neon|Neon
+ashby:airbyte|Airbyte
+ashby:camunda|Camunda
+ashby:paddle|Paddle
+ashby:phantom|Phantom
+ashby:sanity|Sanity
+ashby:safe|Safe
+ashby:resend|Resend
+ashby:pleo|Pleo
+ashby:nethermind|Nethermind
+js:convo|Convo
+jazz:10pearls|10Pearls
+jazz:venturedive|VentureDive
+bz:dubizzlelabs|Dubizzle Labs
+bz:strategic-systems-international|Strategic Systems International
+zoho:tkxel|Tkxel
+zoho:dplit|DPL
+tt:softwarefinder.na|Software Finder
+sr:DeliveryHero@pk|Delivery Hero (foodpanda)
+sr:SoftpersInteractive|Softpers Interactive
+wk:devsinc-17|Devsinc
+wk:inbox-business-technologies|Inbox Business Technologies
+wk:pakistan-single-window|Pakistan Single Window
+wk:pakistan-mobile-communication-limited-pmcl|JazzWorld
+wk:flatgigs|Flatgigs
+wk:igate-technologies|iGATE Technology
+wk:9dtechnologies-1|9D Technologies
+wk:thingtrax|Thingtrax
+wk:tekenable|TEKenable
+wk:interwood-mobel|Interwood Mobel
+wk:jeeny|Jeeny
+# Found by asking the hiring systems for known company names (2026-12-28).
+ashby:1password|1Password
+lever:360learning|360Learning
+ashby:3ive|3ive
+ashby:3y-health|3Y Health
+ashby:a-team|A.Team
+ashby:abby-care|Abby Care
+ashby:abridge|Abridge
+gh:accelerationpartners|Acceleration Partners
+ashby:accurx|Accurx
+lever:achievers|Achievers
+ashby:adapty-io|Adapty.io
+ashby:adjoe|adjoe
+lever:agiloft|agiloft
+ashby:aire|Aire
+gh:airtable|Airtable
+ashby:airtasker|Airtasker
+ashby:airwallex|Airwallex
+ashby:alan|Alan
+lever:alasco|Alasco
+gh:alayacare|AlayaCare
+ashby:albslabs|Albs Labs
+ashby:alchemy|Alchemy
+gh:algolia|Algolia
+ashby:allica-bank|Allica Bank
+lever:alltrails|AllTrails
+ashby:almedia|Almedia
+ashby:alta-ares|Alta Ares
+ashby:alternativepayments|Alternative Payments
+ashby:amber|Amber
+ashby:amplitude|Amplitude
+gh:anaplan|Anaplan
+lever:anchorage|Anchorage
+lever:angellist|AngelList
+ashby:antithesis|Antithesis
+ashby:apollo|Apollo
+lever:apolloresearch|Apollo Research
+gh:appfire|Appfire
+gh:appinio|Appinio
+ashby:aptura|Aptura
+gh:armada|Armada
+ashby:arq|Arq
+gh:artefactlinkedin|Artefactlinkedin
+ashby:artificialanalysis|Artificial Analysis
+gh:asg|ASG
+ashby:ashby|Ashby
+gh:astranis|Astranis
+gh:attaintalent|Attain Talent
+gh:attentive|Attentive
+ashby:attio|Attio
+ashby:augustus|Augustus
+lever:autofi|AutoFi
+gh:avepoint|AvePoint
+ashby:avida|AVIDA
+ashby:avoca|Avoca
+gh:axios|Axios
+ashby:axle-careers|Axle Careers
+ashby:babbel|Babbel
+ashby:backmarket|Backmarket
+gh:baringa|Baringa
+ashby:baseten|Baseten
+gh:baton|Baton
+ashby:beaconai|Beacon AI
+ashby:beamery|Beamery
+ashby:benevity|Benevity
+gh:betterhelp|BetterHelp
+gh:betterment|Betterment
+ashby:billie|Billie
+gh:binance|Binance
+gh:bird|Bird
+gh:bishopfox|Bishop Fox
+lever:blablacar|Blablacar
+ashby:black-forest-labs|Black Forest Labs
+ashby:blacksemiconductor|Black Semiconductor GmbH
+gh:blend|Blend
+lever:blinkux|Blink UX
+ashby:blitzy|Blitzy
+ashby:blp-digital|BLP Digital AG
+ashby:bluedolphin|Bluedolphin
+gh:bobbie|Bobbie
+ashby:bonfireanalytics|Bonfire Analytics
+gh:boulevard|Boulevard
+gh:boxinc|Box
+ashby:brainco|Brainco
+gh:bridgebio|BridgeBio Pharma
+ashby:brightwheel|brightwheel
+gh:bugcrowd|Bugcrowd
+gh:bungie|Bungie
+gh:bursonglobalcareers|Burson
+gh:butterflynetwork|Butterfly Network
+gh:buzzfeed|Buzzfeed
+gh:bybit|Bybit
+ashby:bynder|Bynder
+gh:calendly|Calendly
+gh:calm|Calm.com
+gh:cannondesign|CannonDesign
+gh:capitalontap|Capital on Tap
+gh:careerteam|Career Team
+ashby:careerstrengo|Careerstrengo
+ashby:carwow|Carwow
+gh:catawiki|Catawiki
+gh:cclfg|Cclfg
+ashby:charge-robotics|Charge Robotics
+gh:charlesriverassociates|Charles River Associates
+ashby:checkly|Checkly
+gh:checkr|Checkr
+ashby:circle|Circle
+ashby:circuithub|Circuithub
+gh:cision|Cision
+ashby:clark|Clark
+ashby:clearco|Clearco
+gh:cleo|Cleo
+ashby:clickhouse|ClickHouse
+gh:cloudbeds|Cloudbeds
+ashby:coalesce|Coalesce
+ashby:codat|Codat
+ashby:coder|Coder
+ashby:coderabbit|CodeRabbit
+ashby:cognition|Cognition
+ashby:cohere|Cohere
+gh:comfrt|Comfrt
+gh:commercetools|commercetools
+gh:complyadvantage|ComplyAdvantage
+ashby:conduct|Conduct
+ashby:condukt|Condukt
+ashby:confidential|Confidential
+ashby:consensys|Consensys
+ashby:constructor|Constructor
+ashby:contra|Contra
+gh:controlplane|ControlPlane
+gh:convera|Convera
+gh:cookunity|CookUnity
+gh:coreweave|CoreWeave
+gh:coreweaveu|CoreWeave Europe
+gh:cortex|Cortex
+ashby:cosuno|Cosuno
+gh:covar|CoVar
+gh:cresta|Cresta
+ashby:cribl|Cribl
+ashby:crisp|Crisp
+lever:curai|Curai
+gh:current|Current
+ashby:cuspai|Cuspai
+gh:customerio|Customer.io
+gh:d2l|D2L
+ashby:dapper|Dapper
+gh:dashlane|Dashlane
+gh:dataiku|Dataiku
+ashby:dataleap|Dataleap
+ashby:datasnipper|Datasnipper
+gh:daylightsecurity|Daylight Security
+ashby:deepgram|Deepgram
+ashby:deepl|DeepL
+gh:deliveroo|Deliveroo
+lever:deputy|Deputy
+gh:descript|Descript
+lever:distru|Distru ( )
+ashby:docplanner|Docplanner
+ashby:doctolib|Doctolib
+ashby:dovetail|Dovetail
+ashby:drata|Drata
+ashby:duna|Duna
+ashby:dust|Dust
+ashby:eagle|Eagle
+ashby:egym|Egym
+ashby:eh-energy|Eh Energy
+ashby:eightsleep|Eight Sleep
+lever:ekimetrics|Ekimetrics
+gh:eleoshealth|Eleos Health
+ashby:ema|Ema
+ashby:enactintelligence|Enactintelligence
+ashby:enclave|Enclave
+ashby:enpal|Enpal
+gh:episodesix|Episode Six
+ashby:equall|Equall
+ashby:escape|Escape
+ashby:ethon|Ethon
+gh:eucalyptus|Eucalyptus
+ashby:evervault|Evervault
+gh:ewor|EWOR GmbH
+ashby:exa|Exa
+gh:xntltd|EXANTE
+gh:expel|Expel
+ashby:expensify|Expensify
+gh:extrahopnetworks|ExtraHop
+ashby:eye-security|Eye Security
+ashby:faculty|Faculty
+lever:farfetch|Farfetch
+gh:fastly|Fastly
+ashby:fiducial|Fiducial
+gh:finom|Finom
+gh:five9|Five9
+gh:flatironhealth|Flatiron Health
+ashby:flink|Flink
+gh:flip|Flip
+ashby:float|Float
+ashby:flock|Flock
+ashby:flosports|FloSports, Inc.
+gh:flowtraders|Flow Traders
+ashby:fluency|Fluency
+ashby:footprint|Footprint
+ashby:forethought|Forethought
+gh:form3|Form3 - External
+gh:fosphamarketing|Fospha
+gh:fourthline|Fourthline
+ashby:freetrade|Freetrade
+gh:freshprints|Fresh Prints
+lever:fullscript|Fullscript
+ashby:fullstory|FullStory
+ashby:fundingcircle|Funding Circle
+gh:geotab|Geotab
+ashby:getyourguide|GetYourGuide
+gh:gocardless|GoCardless
+gh:gofasti|GoFasti
+ashby:gorgias|Gorgias
+gh:graphcore|Graphcore
+gh:greenhouse|Greenhouse
+ashby:gridunity|GridUnity
+gh:grover|Grover
+gh:guild|Guild
+gh:gulfwindtechnology|GWT
+ashby:hackerone|HackerOne
+ashby:halter|Halter
+ashby:handshake|Handshake
+ashby:harmattan-ai|Harmattan Ai
+ashby:harvey|Harvey
+ashby:hatch|Hatch
+gh:helsing|Helsing
+ashby:hightouch|Hightouch
+ashby:holidu|Holidu
+gh:hootsuite|Hootsuite
+ashby:hopper|Hopper
+ashby:horizon3ai|Horizon3.ai
+lever:houzz|Houzz
+ashby:hozah|Hozah
+gh:hsogroupbv|HSO Group B.V.
+gh:hudl|Hudl
+gh:hugeinc|HugeInc
+gh:huntress|Huntress Labs
+lever:hush|HUSH
+gh:ialtaholdings|iAltA Holdings
+ashby:iceye|ICEYE
+gh:creativefabrica|idea.ai
+gh:ifit|iFIT
+ashby:ignition|Ignition, Inc.
+ashby:illumio|Illumio
+gh:imafinancialgroup|IMA Financial Group
+gh:imc|IMC
+ashby:improbable|Improbable
+gh:imre|imre
+lever:includedhealth|Included Health
+gh:indiecampers|Indie Campers
+lever:infinit|Infinit
+lever:insify|Insify
+ashby:intonate|Intonate
+gh:isaraerospace|Isar Aerospace SE
+ashby:isembard|Isembard
+ashby:iterable|Iterable
+gh:jamf|Jamf
+gh:jetbrains|JetBrains
+lever:jetsupport|Jetsupport
+ashby:jobber|Jobber
+lever:jobgether|Jobgether
+ashby:joko|Joko
+ashby:jua|Jua
+ashby:junipersquare|Juniper Square
+ashby:juro|Juro
+gh:justworks|Justworks
+lever:kabam|Kabam
+gh:khanacademy|Khan Academy
+gh:klaviyo|Klaviyo
+ashby:klue|Klue
+lever:kogan|Kogan
+ashby:koho|Koho
+lever:kolibrigames|Kolibri Games
+gh:komodohealth|Komodo Health
+ashby:kong|Kong
+lever:kpler|Kpler
+ashby:langchain|LangChain
+gh:later|Later
+gh:lattice|Lattice
+gh:launchpotato|Launch Potato
+ashby:ledger|Ledger
+ashby:legora|Legora
+ashby:lemlist|Lemlist
+ashby:lemon-markets|Lemon Markets
+ashby:lemon-io|Lemon.io
+ashby:lemrock|Lemrock
+gh:lettrlabs|LettrLabs
+lever:levelup|LevelUp
+ashby:lexroom|Lexroom
+lever:lifeforce|Lifeforce
+ashby:lightspeed|Lightspeed
+ashby:lightspeedhq|Lightspeedhq
+ashby:lilt-production|LILT (Production)
+ashby:linkup|Linkup
+ashby:lio|Lio
+gh:litify|Litify
+lever:loftorbital|Loftorbital
+gh:lovable|Lovable
+ashby:loveholidays|loveholidays
+ashby:lucis|Lucis
+lever:luxurypresence|Luxury Presence
+lever:lyrahealth|Lyra Health
+ashby:lyric|Lyric
+ashby:lyzr|Lyzr Inc.
+lever:magnify|Magnify
+ashby:makai-labs|Makai Labs
+ashby:marshmallow|Marshmallow
+ashby:masabi|Masabi
+ashby:mastra|Mastra
+lever:matillion|Matillion
+ashby:mechanize|Mechanize
+lever:mendix|Mendix
+gh:mercury|Mercury
+ashby:middesk|Middesk
+ashby:modal|Modal
+lever:modeln|Model N
+gh:modernhealth|Modern Health
+ashby:mollie|Mollie
+ashby:moneybox|Moneybox
+ashby:monumental|MONUMENTAL
+lever:moonpay|Moonpay
+lever:moonpig|Moonpig
+ashby:morse-micro|Morse Micro
+ashby:moss|Moss
+ashby:motherduck|Motherduck
+gh:motive|Motive
+ashby:motorway|Motorway
+ashby:multiverse|Multiverse
+ashby:mural|Mural
+ashby:mustardseed|Mustardseed
+ashby:mytomorrows|Mytomorrows
+ashby:n8n|n8n
+ashby:nabla|Nabla
+ashby:namespace|Namespace
+gh:tripactions|Navan
+gh:nearmap|Nearmap
+gh:nebius|Nebius
+ashby:neofinancial|Neo Financial
+gh:neo4j|Neo4j
+ashby:nerdwallet|NerdWallet
+ashby:netbird|NetBird
+gh:netlify|Netlify
+ashby:neuphonic|Neuphonic
+ashby:neuralconcept|Neuralconcept
+ashby:newlantern|New Lantern
+gh:newsweek|Newsweek
+gh:nex|Nex
+ashby:nivoda|Nivoda
+ashby:nord-security|Nord Security
+ashby:notion|Notion
+gh:novacredit|Nova Credit
+ashby:nubank|Nubank
+ashby:oaknorth|OakNorth
+gh:ocadogroup|Ocado Group
+gh:octopusdeploy|Octopus Deploy
+lever:odaseva|Odaseva
+ashby:odin|Odin
+gh:ogilvy|Ogilvy
+gh:ojin|Ojin
+gh:oklo|Oklo
+ashby:olix|Olix
+gh:olly|OLLY
+ashby:openai|OpenAI
+ashby:opensea|OpenSea
+gh:oportun|Oportun
+ashby:opsmill|OpsMill
+ashby:orakloncology|Orakl Oncology
+gh:orennia|Orennia
+gh:osano|Osano
+gh:oscar|Oscar Health
+ashby:ostrom|Ostrom
+lever:outreach|Outreach
+gh:outside|Outside
+ashby:oviva|Oviva
+ashby:owkin|Owkin
+lever:palantir|Palantir
+ashby:parloa|Parloa
+ashby:patreon|Patreon
+ashby:patronus|Patronus
+ashby:paxos|Paxos
+ashby:pelico|Pelico
+gh:peloton|Peloton
+ashby:pennylane|Pennylane
+ashby:pennylane-de|Pennylane De
+ashby:pergolux|Pergolux
+ashby:perk|Perk
+ashby:perplexity|Perplexity
+lever:pigment|Pigment
+ashby:pinecone|Pinecone
+gh:pingidentity|Ping Identity
+ashby:plaid|Plaid
+gh:planetlabs|Planet
+ashby:plantingspace|PlantingSpace
+ashby:plasma|Plasma
+ashby:playlab|Playlab
+ashby:playson|Playson
+lever:plooto|Plooto
+lever:pointclickcare|PointClickCare
+ashby:polarsteps|Polarsteps
+lever:policyme|PolicyMe
+ashby:polymath|Polymath
+ashby:praxipal|praxipal
+ashby:praxiseins|PraxisEins
+ashby:primeintellect|Prime Intellect
+ashby:primer|Primer
+ashby:prior-labs|Prior Labs
+ashby:procurify|Procurify
+gh:project44|project44
+gh:prospa|Prospa
+lever:provectus|Provectus
+ashby:proxima-fusion|Proxima Fusion GmbH
+ashby:prudentia-sciences|Prudentia Sciences
+gh:pulse|Pulse Healthcare
+lever:q-ctrl|Q-CTRL
+ashby:qonto|Qonto
+ashby:qorelo|Qorelo
+ashby:quantexa|Quantexa
+ashby:quantum|Quantum
+gh:quince|Quince
+ashby:quora|Quora
+gh:qventus|Qventus
+gh:rga|R/GA
+ashby:railway|Railway
+gh:raisin|Raisin
+ashby:ramp|Ramp
+ashby:reducto|Reducto
+gh:redwoodsoftware|Redwood Software
+ashby:reedsy|Reedsy
+gh:relativity|Relativity Space
+ashby:relevanceai|Relevance AI
+lever:researchgate|ResearchGate
+ashby:rewind|Rewind
+ashby:rho|Rho
+gh:ritual|Ritual
+ashby:river|River
+gh:roblox|Roblox
+ashby:rogo|Rogo
+ashby:rohlik|Rohlik
+ashby:ruby-labs|Ruby Labs
+ashby:runway|Runway
+gh:rushstreetinteractive|Rush Street Interactive
+gh:salesloft|Salesloft
+ashby:sardine|Sardine
+lever:saviynt|Saviynt
+gh:sbenergy|SB Energy
+ashby:scalera|Scalera
+ashby:scholarly|Scholarly
+lever:scholarrock|Scholarrock
+ashby:scoreplay|Scoreplay
+gh:scout24|Scout24
+ashby:se3|Se3
+gh:seatgeek|SeatGeek
+ashby:secfix|Secfix
+ashby:secureframe|Secureframe
+ashby:sentilink|SentiLink
+ashby:sereact|Sereact GmbH
+ashby:serverobotics|Serve Robotics
+ashby:sfg20|Sfg20
+ashby:sierra|Sierra
+ashby:siteminder|Siteminder
+gh:sitimecorporation|SiTime Corporation
+ashby:skin-analytics|Skin Analytics
+ashby:skynrg|Skynrg
+ashby:slingshotai|Slingshotai
+gh:smartling|Smartling
+ashby:snowflake|Snowflake
+ashby:snyk|Snyk
+gh:sohohouseco|Soho House & Co.
+ashby:solace|Solace
+ashby:solink|Solink
+ashby:sona|Sona
+lever:sonarsource|Sonarsource
+ashby:sonder|Sonder
+gh:spacex|SpaceX
+ashby:spade|Spade
+gh:sparkadvisors|Spark Advisors
+ashby:sparta-commodities|Sparta Commodities
+ashby:special|Special
+ashby:speechmatics|Speechmatics
+gh:sphinxdefense|Sphinx Defense
+gh:spryker|Spryker
+gh:stabilityai|Stability AI
+gh:stackadapt|StackAdapt
+ashby:stackfuel|Stackfuel
+gh:staffbase|Staffbase
+ashby:standardbots|Standard Bots
+ashby:starbridge|Starbridge
+lever:stardog|Stardog
+ashby:statista|Statista
+ashby:stealth|Stealth
+ashby:stealthrocketrystartup|Stealthrocketrystartup
+ashby:stellar|Stellar
+lever:storiogroup|Storiogroup
+ashby:stream|Stream
+ashby:stuut-ai|Stuut Ai
+ashby:substack|Substack
+gh:suitsupply|Suitsupply
+gh:sumologic|Sumo Logic
+ashby:surveymonkey|SurveyMonkey
+gh:tailscale|Tailscale
+ashby:taktile|Taktile
+ashby:talos-trading|Talos Trading
+ashby:tandem-health|Tandem Health
+gh:tanium|Tanium
+gh:tavily|Tavily
+ashby:tebi|Tebi
+ashby:testgorilla|TestGorilla
+lever:theathletic|The Athletic
+ashby:the-exploration-company|The Exploration Company
+lever:theodo|Theodo
+lever:thinkahead|Think Ahead
+ashby:thinkific|Thinkific
+ashby:thought-machine|Thought Machine
+ashby:thumbtack|Thumbtack
+gh:togetherai|Together AI
+ashby:tonies|Tonies
+ashby:top-hat|Top Hat
+ashby:trading212|Trading 212
+gh:travix|Travix
+gh:trivago|trivago
+ashby:trm-labs|TRM Labs
+ashby:true-talent-solutions-partners|True Talent Solutions Partners
+ashby:truelayer|TrueLayer
+ashby:truelogic|Truelogic
+ashby:trulioo|Trulioo
+gh:tulip|Tulip Interfaces
+ashby:tutor-intelligence|Tutor Intelligence
+gh:twitch|Twitch
+ashby:uforce|Uforce
+gh:ultratendency|Ultra Tendency
+gh:unbounce|Unbounce
+ashby:uncountable|Uncountable
+ashby:validio|Validio
+gh:veeamsoftware|Veeam Software
+lever:veeva|Veeva
+ashby:vio|Vio
+ashby:visier|Visier
+gh:wundermanthompson|VML
+gh:volterapower|Voltera Power
+ashby:voodoo|Voodoo
+gh:voxmedia|Vox Media Group
+gh:voy|Voy
+ashby:vultr|Vultr
+ashby:vynca|Vynca
+lever:waabi|Waabi
+lever:walkme|WalkMe
+ashby:watershed|Watershed
+lever:wattpad|Wattpad
+gh:waymo|Waymo
+ashby:wayve|Wayve
+lever:wealthfront|Wealthfront
+ashby:wealthsimple|Wealthsimple
+ashby:wearebeyondsports|Wearebeyondsports
+ashby:weaviate|Weaviate
+ashby:webflow|Webflow
+gh:gympass|Wellhub
+lever:weloglobal|Welo Global
+gh:whogivesacrap|Who Gives A Crap
+gh:wise|Wise
+gh:wooga|Wooga
+gh:workato|Workato
+gh:workleap|Workleap
+gh:wppmedia|WPP Media
+lever:wpromote|Wpromote
+ashby:xero|Xero
+lever:xsolla|Xsolla
+ashby:xyz-reality|Xyz Reality
+ashby:yeet|yeet
+ashby:zefir|Zefir
+ashby:zefr|Zefr
+ashby:zego|Zego
+ashby:zencastr|Zencastr
+ashby:zenjob|Zenjob
+ashby:ziina|Ziina
+ashby:zip|Zip
+gh:zocdoc|Zocdoc
+gh:zoominfo|ZoomInfo Technologies LLC
+lever:zoox|Zoox
+lever:zopa|Zopa
+gh:oura|ŌURA
