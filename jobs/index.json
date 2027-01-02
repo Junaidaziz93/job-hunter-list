@@ -1,0 +1,30 @@
+{
+ "at": 1798869600436,
+ "employers": 764,
+ "answered": 763,
+ "read": 54319,
+ "lists": {
+  "PK": 347,
+  "US": 15669,
+  "GB": 3235,
+  "CA": 1904,
+  "AU": 666,
+  "DE": 1997,
+  "NL": 801,
+  "remote": 168,
+  "other": 10726,
+  "US-qa": 278,
+  "GB-qa": 25,
+  "CA-qa": 29,
+  "AU-qa": 4,
+  "DE-qa": 36,
+  "NL-qa": 10,
+  "other-qa": 201
+ },
+ "failed": [
+  "lever:researchgate HTTP 404"
+ ],
+ "silent": {
+  "lever:researchgate": 1798419620283
+ }
+}
